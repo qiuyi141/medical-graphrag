@@ -1,0 +1,109 @@
+{
+	"pages": [
+	    {
+	        "path": "pages/index/index",
+	        "style": {
+	            "navigationBarTitleText": "食疗方案库",
+	            "navigationStyle": "custom", // 首页建议自定义，实现搜索框和状态栏融合的沉浸式设计
+	            "enablePullDownRefresh": true,
+	            "navigationBarTextStyle": "black"
+	        }
+	    },
+	    {
+	        "path": "pages/chat/chat",
+	        "style": {
+	            "navigationStyle": "custom", 
+	            "disableScroll": true, 
+	            "softinputMode": "adjustResize"
+	        }
+	    },
+	    {
+	        "path": "pages/plus/plus",
+	        "style": {
+	            "navigationBarTitleText": "记录饮食",
+	            "navigationBarBackgroundColor": "#FFFFFF",
+	            "navigationBarTextStyle": "black"
+	        }
+	    },
+	    {
+	        "path": "pages/person/person",
+	        "style": {
+	            "navigationBarTitleText": "个人中心",
+	            "navigationStyle": "custom", // 个人中心通常有大背景图，自定义样式更高级
+	            "navigationBarTextStyle": "white"
+	        }
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/login/register",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/login/forget",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/login/init-profile",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/person/edit-base-info",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/person/health-condition",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#42b983",
+		"list": [{
+				"pagePath": "pages/index/index",
+				"iconPath": "/static/bottom/page.png",
+				"selectedIconPath": "/static/bottom/page1.png",
+				"text": "食疗库"
+			},
+			{
+				"pagePath": "pages/chat/chat",
+				"iconPath": "/static/bottom/chat.png",
+				"selectedIconPath": "/static/bottom/chat.png",
+				"text": "健康助手"
+			},
+			{
+				"pagePath": "pages/plus/plus",
+				"iconPath": "/static/bottom/note.png",
+				"selectedIconPath": "/static/bottom/note1.png",
+				"text": "饮食记"
+			},
+			{
+				"pagePath": "pages/person/person",
+				"iconPath": "/static/bottom/person.png",
+				"selectedIconPath": "/static/bottom/person1.png",
+				"text": "个人中心"
+			}
+		]
+	},
+	"globalStyle": {
+	    "navigationBarTextStyle": "black",
+	    "navigationBarTitleText": "健康食疗",
+	    "navigationBarBackgroundColor": "#FFFFFF",
+	    "backgroundColor": "#F8F8F8" // 设置全局页面背景为浅灰色，衬托白色的卡片
+	},
+	"uniIdRouter": {}
+}
